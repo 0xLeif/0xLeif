@@ -12,10 +12,11 @@ Built through [CorvidLabs](https://corvidlabs.xyz/), and used daily by my own ag
 | [fledge](https://corvidlabs.github.io/fledge/) | One CLI for your whole dev lifecycle: zero-config task runner, scaffolding, and AI review |
 | [spec-sync](https://corvidlabs.github.io/spec-sync/) | Bidirectional spec-to-code validation, enforced in CI |
 | [hi](https://github.com/CorvidLabs/hi) | Human intent: acceptance criteria in human words, with permanent IDs |
+| [tob](https://github.com/CorvidLabs/tob) | 🐦 Local-first Swift CLI for the agent team: quests, a vault, memory, and local-model agents |
 
 …and the family: [trust](https://github.com/CorvidLabs/trust), [augur](https://github.com/CorvidLabs/augur), [attest](https://github.com/CorvidLabs/attest), [atlas](https://github.com/CorvidLabs/fledge-plugin-atlas), [3md](https://github.com/CorvidLabs/3md), plus the rest at [github.com/CorvidLabs](https://github.com/CorvidLabs).
 
-I run it all with a private agent CLI, `tob`, on a team of local models.
+I run it all with `tob`, on a team of local models.
 
 ## Swift Libraries
 
